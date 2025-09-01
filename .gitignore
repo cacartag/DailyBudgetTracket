@@ -1,15 +1,90 @@
+gitignore
+# IDE files
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Local configuration (sensitive, machine-specific)
 local.properties
+
+# Gradle files
+.gradle/
+build/
+captures/
+*.apk
+*.aab
+*.jar
+*.aar
+*.dex
+*.class
+
+# Android Studio generated files
+generated/
+# If you are using Android Studio's Nav Editor
+.idea/navEditor.xml
+# If you are using Android Studio's Asset Wizard
+.idea/assetWizardSettings.xml
+
+# Log files
+*.log
+
+# Keystore files (NEVER commit these)
+*.jks
+*.keystore
+*.cer
+*.pem
+
+# Google Services (if you download the JSON file directly into the app module)
+# It's better to place google-services.json outside version control if possible,
+# or use environment variables for CI. If you must commit it for specific reasons,
+# ensure it doesn't contain highly sensitive client secrets.
+# google-services.json
+
+# Firebase Crashlytics
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# Profiler snapshots
+*.hprof
+*.snapshot
+*.capture
+
+# Lint results
+lint/reports/
+lint-results-*.xml
+lint-results-*.html
+
+# Test results
+test-results/
+test-reports/
+
+# Emulator & System Images (sometimes downloaded into project)
+system-images/
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows
+ehthumbs.db # Windows
+Desktop.ini # Windows
+$RECYCLE.BIN/ # Windows
+
+# Node Modules (if you use any JS tools like React Native, Cordova, etc. within the project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Buck build system (if used)
+buck-out/
+.buckd/
+*.buckconfig
+.bucklogging/
+
+# Kover (code coverage)
+*.kover
